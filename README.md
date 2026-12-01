@@ -1,3 +1,14 @@
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-Commercials&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-Commercials banner" />
+# MuseAi-Commercials
+> No-build static microsite and reusable scene-only commercial kit for dark, calm, animated MuseAi promotions.
+![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
+![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
+![FedPromptly](https://img.shields.io/badge/FedPromptly-fedpromptly.com-ff7a59?style=flat-square)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+</div>
+---
+
 # MuseAi / FED-OS
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-73b7ff.svg)](LICENSE.md) [![Static HTML](https://img.shields.io/badge/site-static%20HTML-9b7cff.svg)](#quick-start)
