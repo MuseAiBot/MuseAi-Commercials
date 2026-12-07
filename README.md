@@ -1,5 +1,4 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-Commercials&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-Commercials banner" />
 # MuseAi-Commercials
 ![Muse Commercials](assets/hero.svg)
 > No-build static microsite and reusable scene-only commercial kit for dark, calm, animated MuseAi promotions.
