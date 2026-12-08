@@ -9,6 +9,13 @@
 </div>
 ---
 
+
+## Diagrams
+
+![The method in one minute](images/method-six-steps.png)
+![Frame-check at five moments](images/frame-check-moments.png)
+![What is included — no build, no package manager](images/what-is-included.png)
+
 # MuseAi / FED-OS
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-73b7ff.svg)](LICENSE.md) [![Static HTML](https://img.shields.io/badge/site-static%20HTML-9b7cff.svg)](#quick-start)
