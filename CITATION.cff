@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use MuseAi-Commercials, please cite it as below."
+type: software
+title: MuseAi-Commercials
+version: 0.1.0
+date-released: 2026-12-11
+abstract: "No-build static microsite and reusable scene-only commercial kit for dark, calm, animated MuseAi promotions."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/MuseAi-Commercials"
+url: "https://museaibot.github.io/MuseAi-Commercials/"
+license: MIT
+keywords:
+  - advertising
+  - commercials
+  - css
+  - html
+  - javascript
+  - marketing
+  - muse-ai
+  - museai
